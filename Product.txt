@@ -1,0 +1,6 @@
+Vitamin C Serum,Garnier,256,1000,France
+Skin Cleanser,Cetaphil,40,280,Switzerland
+Sunscreen,Aqualogica,308,700,India
+Hidden Leaf Mask,Indian Beauty,154,850,India
+Sprit Bath Elixir,Brew Naturals,222,1250,UK
+Stardust Spray,LEU,217,2500,South Korea
